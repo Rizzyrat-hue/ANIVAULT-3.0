@@ -864,3 +864,107 @@ button:hover{
   );
  }
 }
+.modal-banner{
+
+ width:100%;
+ max-height:220px;
+
+ object-fit:cover;
+
+ border-radius:18px;
+
+ margin-bottom:15px;
+}
+
+.modal-cover{
+
+ width:180px;
+
+ border-radius:16px;
+
+ margin-bottom:15px;
+}
+
+.modal-description{
+
+ margin-top:15px;
+
+ margin-bottom:15px;
+
+ line-height:1.6;
+}
+
+.modal-actions{
+
+ display:flex;
+
+ flex-wrap:wrap;
+
+ gap:10px;
+
+ margin-top:15px;
+
+ margin-bottom:15px;
+}
+.dragging{
+
+ opacity:.5;
+
+ transform:
+ scale(.97);
+}
+
+.fab{
+
+ animation:
+ pulse 2s infinite;
+}
+
+@keyframes pulse{
+
+ 0%{
+
+  transform:
+  scale(1);
+
+ }
+
+ 50%{
+
+  transform:
+  scale(1.08);
+
+ }
+
+ 100%{
+
+  transform:
+  scale(1);
+
+ }
+
+}
+.analytics-grid{
+
+ display:grid;
+
+ grid-template-columns:
+ repeat(
+ auto-fit,
+ minmax(
+ 180px,
+ 1fr
+ )
+ );
+
+ gap:12px;
+
+ margin-bottom:20px;
+}
+
+#seasonBadge{
+
+ text-align:center;
+
+ font-weight:bold;
+}
